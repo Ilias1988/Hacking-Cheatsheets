@@ -4,6 +4,10 @@
 
 Praktische Leitfäden für Penetrationstests, defensive Sicherheit, CTF-Übungen und Cybersecurity-Werkzeuge. Diese Seite erschließt alle 127 Dokumente aus 77 Themenordnern in deutscher Übersetzung aus dem Englischen.
 
+## 📚 DaySec-Glossar zur Cybersicherheit
+
+Das [DaySec-Glossar zur Cybersicherheit](https://daysec.org/glossary/) dient als Nachschlagewerk beim Lesen der Cheatsheets und von Sicherheitshinweisen. Es umfasst 172 englische Fachbegriffe, darunter CVE, CVSS, CSP und JWT. Du kannst nach Kürzeln oder vollständigen Begriffen suchen, nach Themen filtern oder im A–Z-Verzeichnis stöbern.
+
 ## 📋 Themenübersicht
 
 - [Angriffsmethodik (Kill Chain)](#category-01)

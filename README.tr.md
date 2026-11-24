@@ -51,6 +51,12 @@
 
 ---
 
+## 📚 DaySec Siber Güvenlik Sözlüğü
+
+Başvuru notlarını veya güvenlik duyurularını okurken [DaySec Siber Güvenlik Sözlüğü’ne](https://daysec.org/glossary/) göz atabilirsiniz. Sözlük, CVE, CVSS, CSP ve JWT dahil 172 İngilizce terim içeriyor. Kısaltma veya tam adla arama yapabilir, konuya göre filtreleyebilir ya da A–Z dizinine göz atabilirsiniz.
+
+---
+
 ## 🎯 Saldırı Metodolojisi (Kill Chain)
 
 > MITRE ATT&CK çerçevesini temel alan, sızma testleri için eksiksiz adım adım rehber.

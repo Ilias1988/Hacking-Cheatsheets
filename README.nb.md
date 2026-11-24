@@ -4,6 +4,10 @@
 
 Praktiske veiledninger for penetrasjonstesting, defensiv sikkerhet, CTF-øvelser og verktøy for cybersikkerhet. Denne siden samler alle de 127 dokumentene i 77 temamapper, oversatt fra engelsk.
 
+## 📚 DaySecs ordliste for cybersikkerhet
+
+Bruk [DaySecs ordliste for cybersikkerhet](https://daysec.org/glossary/) som oppslagsverk når du leser juksearkene eller sikkerhetsvarsler. Ordlisten inneholder 172 engelske faguttrykk, blant annet CVE, CVSS, CSP og JWT. Søk etter forkortelsen eller hele uttrykket, filtrer etter tema eller bla i A–Z-registeret.
+
 ## 📋 Innhold etter kategori
 
 - [Angrepsmetodikk (Kill Chain)](#category-01)

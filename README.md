@@ -72,6 +72,12 @@ English remains the primary version. The translations cover all **127 guides acr
 
 ---
 
+## 📚 DaySec Cybersecurity Glossary
+
+Use the [DaySec Cybersecurity Glossary](https://daysec.org/glossary/) as a reference while reading the cheatsheets or a vulnerability advisory. It covers 172 terms, including CVE, CVSS, CSP, and JWT. Search by acronym or full name, filter by topic, or browse the A–Z index.
+
+---
+
 ## 🎯 Attack Methodology (Kill Chain)
 
 > **NEW!** Complete step-by-step guide for penetration testing based on MITRE ATT&CK framework.

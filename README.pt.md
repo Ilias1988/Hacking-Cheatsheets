@@ -4,6 +4,10 @@
 
 Guias práticos para testes de intrusão, segurança defensiva, exercícios CTF e ferramentas de cibersegurança. Esta página reúne os 127 documentos das 77 pastas temáticas, traduzidos do inglês.
 
+## 📚 Glossário de cibersegurança do DaySec
+
+Usa o [glossário de cibersegurança do DaySec](https://daysec.org/glossary/) como referência ao consultar as fichas de apoio ou os avisos de segurança. Reúne 172 termos em inglês, incluindo CVE, CVSS, CSP e JWT. Pesquisa pela sigla ou pelo nome completo, filtra por tema ou consulta o índice de A a Z.
+
 ## 📋 Índice de categorias
 
 - [Metodologia de ataque (Kill Chain)](#category-01)
