@@ -11,7 +11,7 @@
 | **TinEye** | tineye.com | Exact matches |
 | **Bing Images** | bing.com/images | Alternative |
 | **PimEyes** | pimeyes.com | Face recognition |
-| **Face2social** | face2social.com | Social profiles |
+| **Face2social** | face2social.com | Face recognition search (not a general reverse image search) — US only, full results require a paid plan |
 
 ---
 
