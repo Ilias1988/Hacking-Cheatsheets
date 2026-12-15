@@ -18,6 +18,7 @@
 | **ViewDNS** | viewdns.info | DNS tools |
 | **BuiltWith** | builtwith.com | Technology stack |
 | **Wappalyzer** | wappalyzer.com | Tech detection |
+| **NetAPI** | netapi.com/datasets-all-domains | Domain datasets with DNS, IP, WHOIS dates, new and deleted domains daily |
 
 ---
 
