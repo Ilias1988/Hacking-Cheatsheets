@@ -18,7 +18,7 @@
 | **Namechk** | namechk.com | 100+ sites |
 | **KnowEm** | knowem.com | 500+ sites |
 | **WhatsMyName** | whatsmyname.app | Web-based |
-| **UserSearch** | https://usersearch.com/ | Web-based username research; some checks need no account. Full access requires an account, with premium OSINT data paid. |
+| **UserSearch** | https://usersearch.com/ | Web-based username search with a free account; premium OSINT data is paid. |
 
 ### Sherlock
 ```bash
