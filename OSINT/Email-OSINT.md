@@ -105,7 +105,6 @@ patterns = [
 | **Snusbase** | snusbase.com | Paid |
 | **IntelX** | intelx.io | Freemium |
 | **Have I Been Ransomed?** | haveibeenransom.com | Freemium |
-| **Breach House** | breach.house | Free |
 
 ### HIBP API
 ```bash
