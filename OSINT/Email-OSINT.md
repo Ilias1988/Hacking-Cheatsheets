@@ -104,6 +104,7 @@ patterns = [
 | **LeakCheck** | leakcheck.io | Paid |
 | **Snusbase** | snusbase.com | Paid |
 | **IntelX** | intelx.io | Freemium |
+| **Have I Been Ransomed?** | haveibeenransom.com | Freemium |
 
 ### HIBP API
 ```bash
